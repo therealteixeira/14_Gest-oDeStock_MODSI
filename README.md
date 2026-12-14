@@ -125,28 +125,11 @@ sudo mysql stocks < sql/schema.sql
 5. Abrir **`http://localhost/stocks/instalar.php`** uma única vez, para criar as contas iniciais, e depois **apagar o `instalar.php`**.
 6. Entrar em **`http://localhost/stocks/login.php`**.
 
-### ✉️ Envio de emails (opcional)
-
-Copiar `config_email.exemplo.php` para `config_email.php` e preencher com uma conta Gmail e a respetiva *palavra-passe de aplicação*. Sem isto, a aplicação funciona normalmente, mas não envia emails.
-
-## 🖼️ Ecrãs
-
-| Login | Dashboard |
-|:---:|:---:|
-| *(adicionar captura)* | *(adicionar captura)* |
-
-> Capturas de ecrã em `docs/` (por exemplo, `docs/login.png`) e depois referenciadas aqui com `![Login](docs/login.png)`.
-
-## 🔭 Trabalho futuro
-
-- Leitura de códigos de barras por câmara
-- Previsão de reposição com base no histórico de saídas
-- API REST para integração com outros sistemas
-- Aplicação móvel para o armazém
 
 ## 👤 Autor
 
 **Tiago Teixeira**
+**Bernardo Sousa**
 Mestrado em Engenharia Eletrotécnica e de Computadores, ISEP
 
 ---
