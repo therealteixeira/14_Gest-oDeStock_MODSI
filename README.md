@@ -128,7 +128,7 @@ sudo mysql stocks < sql/schema.sql
 
 ## 👤 Autor
 
-**Tiago Teixeira**
+**Tiago Teixeira** e 
 **Bernardo Sousa**
 Mestrado em Engenharia Eletrotécnica e de Computadores, ISEP
 
